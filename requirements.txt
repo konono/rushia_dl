@@ -56,5 +56,5 @@ watchfiles==1.1.1
     # via uvicorn
 websockets==15.0.1
     # via uvicorn
-yt-dlp==2026.10.21
+yt-dlp==2026.10.26
     # via rushia-dl
